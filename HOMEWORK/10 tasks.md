@@ -1,7 +1,12 @@
 # 10 задач по ADO.NET для проекта «Автозапчасти»
 
 ## 1. Поиск запчастей по названию и артикулу
-![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/enshot_1.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0101.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0102.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0103.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0104.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0105.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0106.png)
 ## 2. Удаление запчасти с проверкой результата
 ## 3. Статистика по складу одним запросом
 ## 4. Оформление заказа в транзакции
