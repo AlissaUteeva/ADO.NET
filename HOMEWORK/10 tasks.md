@@ -24,8 +24,22 @@
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0405.png)
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0406.png)
 ## 5. Массовое поступление товара с откатом при ошибке
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0501.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0502.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0503.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0504.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0505.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0506.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0507.png)
 ## 6. «Сырое» чтение через NpgsqlDataReader
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0601.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0602.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0603.png)
 ## 7. DataTable через NpgsqlDataAdapter
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0701.png)
 ## 8. Асинхронная версия GetAllParts
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0801.png)
 ## 9. Обработка уникального ограничения (SqlState)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0901.png)
 ## 10. Пул соединений и Maximum Pool Size
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/1001.png)
