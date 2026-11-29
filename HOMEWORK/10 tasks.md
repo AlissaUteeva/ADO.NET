@@ -37,8 +37,14 @@
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0603.png)
 ## 7. DataTable через NpgsqlDataAdapter
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0701.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0702.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0703.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0704.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0705.png)
 ## 8. Асинхронная версия GetAllParts
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0801.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0802.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0803.png)
 ## 9. Обработка уникального ограничения (SqlState)
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0901.png)
 ## 10. Пул соединений и Maximum Pool Size
