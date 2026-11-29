@@ -47,5 +47,11 @@
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0803.png)
 ## 9. Обработка уникального ограничения (SqlState)
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0901.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0902.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/0903.png)
 ## 10. Пул соединений и Maximum Pool Size
 ![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/1001.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/1002.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/1003.png)
+![adonet](https://github.com/AlissaUteeva/ADO.NET/blob/main/HOMEWORK/SH/1004.png)
+# NpgsqlConnection при вызове Dispose() (при using) не закрывает TCP-соединение с базой навсегда а просто возвращает его в пул для повторного использования.
